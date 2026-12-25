@@ -1,16 +1,24 @@
-## Hi there 👋
+# Howdy, I'm AnchorageBadger 🍃
 
-<!--
-**AnchorageBadger/AnchorageBadger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML engineer. I break things, then fix them.
 
-Here are some ideas to get you started:
+> Android developer | Python & SQL. Building with Python and TypeScript. Into hiking. Learning Slovak.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Java & Kotlin` · `C & Linux` · `Python, Go & Rust` · `Python & Flask` · `Python & pandas` · `JavaScript & React`
+
+### These days
+
+- 🔨 Building a game prototype
+- 🧪 Exploring performance
+- 📍 Around Busan South Korea
+
+### A few things about me
+
+- 🌱 Learning Czech and Dutch
+- 🔭 Currently building a Rust rewrite of something
+- 📍 Based in Busan South Korea
+
+### Curious about
+
+- distributed systems
+- testing
